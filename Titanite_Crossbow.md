@@ -1,0 +1,1 @@
+#REDIRECT [Titanite Tools#Crossbow](Titanite_Tools#Crossbow.md)

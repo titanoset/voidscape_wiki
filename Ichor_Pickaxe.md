@@ -1,0 +1,1 @@
+#REDIRECT[Ichor Tools#Pickaxe](Ichor_Tools#Pickaxe.md)

@@ -1,0 +1,1 @@
+#REDIRECT [Voidic Crystal Armor#Chestplate](Voidic_Crystal_Armor#Chestplate.md)

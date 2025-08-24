@@ -1,0 +1,1 @@
+#REDIRECT [Titanite Tools#Bow](Titanite_Tools#Bow.md)

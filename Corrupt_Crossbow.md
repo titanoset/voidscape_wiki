@@ -1,0 +1,1 @@
+#REDIRECT [Corrupt Tools#Crossbow](Corrupt_Tools#Crossbow.md)

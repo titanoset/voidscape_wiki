@@ -1,0 +1,1 @@
+#REDIRECT [Ichor Armor#Leggings](Ichor_Armor#Leggings.md)

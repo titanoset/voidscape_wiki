@@ -1,0 +1,1 @@
+#REDIRECT [Corrupt Tools#Bow](Corrupt_Tools#Bow.md)

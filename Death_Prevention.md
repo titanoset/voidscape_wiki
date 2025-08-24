@@ -1,0 +1,1 @@
+Players cannot die in the Void. Instead they are teleported back to their spawn point in the Overworld with half a heart.

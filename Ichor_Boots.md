@@ -1,0 +1,1 @@
+#REDIRECT [Ichor Armor#Boots](Ichor_Armor#Boots.md)

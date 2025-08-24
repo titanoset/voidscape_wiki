@@ -1,0 +1,1 @@
+#REDIRECT [Voidic Crystal Tools#Pickaxe](Voidic_Crystal_Tools#Pickaxe.md)

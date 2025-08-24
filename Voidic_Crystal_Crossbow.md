@@ -1,0 +1,1 @@
+#REDIRECT [Voidic Crystal Tools#Crossbow](Voidic_Crystal_Tools#Crossbow.md)

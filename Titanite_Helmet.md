@@ -1,0 +1,1 @@
+#REDIRECT [Titanite Armor#Helmet](Titanite_Armor#Helmet.md)

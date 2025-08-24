@@ -1,0 +1,1 @@
+#REDIRECT[Astral Tools#Crossbow](Astral_Tools#Crossbow.md)

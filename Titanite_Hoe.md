@@ -1,0 +1,1 @@
+#REDIRECT [Titanite Tools#Hoe](Titanite_Tools#Hoe.md)

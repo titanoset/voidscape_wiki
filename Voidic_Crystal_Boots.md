@@ -1,0 +1,1 @@
+#REDIRECT [Voidic Crystal Armor#Boots](Voidic_Crystal_Armor#Boots.md)

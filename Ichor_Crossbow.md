@@ -1,0 +1,1 @@
+#REDIRECT[Ichor Tools#Crossbow](Ichor_Tools#Crossbow.md)

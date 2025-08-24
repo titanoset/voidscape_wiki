@@ -1,0 +1,1 @@
+#REDIRECT [Astral Armor#Chestplate](Astral_Armor#Chestplate.md)

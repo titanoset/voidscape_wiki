@@ -1,0 +1,1 @@
+#REDIRECT [Voidic Crystal Tools#Shield](Voidic_Crystal_Tools#Shield.md)

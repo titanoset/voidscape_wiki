@@ -1,0 +1,1 @@
+#REDIRECT [Astral Armor#Leggings](Astral_Armor#Leggings.md)

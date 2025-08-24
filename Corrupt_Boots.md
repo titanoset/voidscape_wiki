@@ -1,0 +1,1 @@
+#REDIRECT [Corrupt Armor#Boots](Corrupt_Armor#Boots.md)

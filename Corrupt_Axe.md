@@ -1,0 +1,1 @@
+#REDIRECT [Corrupt Tools#Axe](Corrupt_Tools#Axe.md)

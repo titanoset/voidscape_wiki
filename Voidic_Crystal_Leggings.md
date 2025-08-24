@@ -1,0 +1,1 @@
+#REDIRECT [Voidic Crystal Armor#Leggings](Voidic_Crystal_Armor#Leggings.md)

@@ -1,0 +1,1 @@
+#REDIRECT [Corrupt Armor#Chestplate](Corrupt_Armor#Chestplate.md)

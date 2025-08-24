@@ -1,0 +1,1 @@
+#REDIRECT[Ichor Tools#Bow](Ichor_Tools#Bow.md)

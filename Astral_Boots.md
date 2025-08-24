@@ -1,0 +1,1 @@
+#REDIRECT [Astral Armor#Boots](Astral_Armor#Boots.md)

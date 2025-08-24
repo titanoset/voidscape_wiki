@@ -1,0 +1,1 @@
+#REDIRECT [Voidic Crystal Tools#Axe](Voidic_Crystal_Tools#Axe.md)

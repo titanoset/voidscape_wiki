@@ -1,0 +1,1 @@
+#REDIRECT [Titanite Tools#Pickaxe](Titanite_Tools#Pickaxe.md)

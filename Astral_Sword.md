@@ -1,0 +1,1 @@
+#REDIRECT[Astral Tools#Sword](Astral_Tools#Sword.md)

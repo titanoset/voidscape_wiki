@@ -1,0 +1,1 @@
+#REDIRECT[Ichor Tools#Sword](Ichor_Tools#Sword.md)

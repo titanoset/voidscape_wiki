@@ -1,0 +1,1 @@
+#REDIRECT [Corrupt Tools#Sword](Corrupt_Tools#Sword.md)

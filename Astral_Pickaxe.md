@@ -1,0 +1,1 @@
+#REDIRECT[Astral Tools#Pickaxe](Astral_Tools#Pickaxe.md)

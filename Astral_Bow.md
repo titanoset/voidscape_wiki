@@ -1,0 +1,1 @@
+#REDIRECT[Astral Tools#Bow](Astral_Tools#Bow.md)

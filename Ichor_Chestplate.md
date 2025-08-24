@@ -1,0 +1,1 @@
+#REDIRECT [Ichor Armor#Chestplate](Ichor_Armor#Chestplate.md)
